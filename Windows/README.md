@@ -1,12 +1,14 @@
 # Darkness Falls for Windows
 
+**[Download Darkness Falls 0.1.0 alpha for Windows](https://github.com/Deamion/arpggame-clients/releases/download/windows-v0.1.0-alpha/darkness-falls-windows-0.1.0-alpha.zip)** (zip, 1.8 GB)
+
+Release page: https://github.com/Deamion/arpggame-clients/releases/tag/windows-v0.1.0-alpha
+
 ## Install
 
-1. Open this repo's **Releases** page and pick the newest Windows release
-   (for example **Windows 0.1.0 alpha**).
-2. Download `darkness-falls-windows-<version>.zip`.
-3. Right-click the zip, choose **Extract All…**, and extract it somewhere with about 4 GB free.
-4. Open the extracted `DarknessFalls` folder and run **DarknessFalls.exe**.
+1. Download the zip with the link above (or pick the newest Windows release on this repo's **Releases** page).
+2. Right-click the zip, choose **Extract All…**, and extract it somewhere with about 4 GB free.
+3. Open the extracted `DarknessFalls` folder and run **DarknessFalls.exe**.
 
 Windows may warn that the game is from an unknown publisher (it isn't signed yet): click **More info**, then
 **Run anyway**.
