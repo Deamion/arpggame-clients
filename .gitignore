@@ -1,0 +1,5 @@
+# The games themselves are too big for git: they go on the Releases page as zips.
+/Windows/DarknessFalls/
+/Windows/release/
+/Mac/*/
+.DS_Store
