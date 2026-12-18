@@ -5,7 +5,7 @@ Finished, playable builds of Darkness Falls, one folder per platform. The games 
 
 | Platform | Notes |
 |---|---|
-| [Windows](Windows/README.md) | 64-bit Windows 10 or 11. **[Download 0.1.0 alpha](https://github.com/Deamion/arpggame-clients/releases/download/windows-v0.1.0-alpha/darkness-falls-windows-0.1.0-alpha.zip)** (1.8 GB) |
+| [Windows](Windows/README.md) | 64-bit Windows 10 or 11. **[Download 0.2.0 alpha](https://github.com/Deamion/arpggame-clients/releases/download/windows-v0.2.0-alpha/darkness-falls-windows-0.2.0-alpha.zip)** (1.8 GB) |
 | Mac | coming later |
 
 These are alpha builds: expect bugs, and please don't share them outside the test group.
